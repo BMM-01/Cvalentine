@@ -1,0 +1,46 @@
+/* style.css */
+body {
+  background-image: url("fond1.jpeg"); /* chemin vers ton image */
+  background-size: cover;       /* l’image couvre toute la fenêtre */
+  background-position: center;  /* centrée */
+  background-repeat: no-repeat; /* pas de répétition */
+  margin: 0;                    /* supprime les marges par défaut */
+  font-family: Arial, sans-serif; /* optionnel : police globale */
+}
+
+
+.container {
+  
+  background-color: rgba(255, 255, 255, 0.8); /* fond semi-transparent pour lisibilité */
+  text-align: center;
+  width: 25%;
+  margin: 40px auto;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+button {
+  margin: 10px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  background-color: #4CAF50;
+  color: #fff;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #3e8e41;
+}
+
+#resultat {
+  font-size: 18px;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+#image {
+    max-width: 100%;
+    height: auto;
+    object-fit: cover;
+}
